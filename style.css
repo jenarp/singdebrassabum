@@ -283,21 +283,19 @@ h2 {
    ========================================================== */
 
 .events-wrap {
-    background: #172f39;
+    background-color: #080808;
+    background-image: linear-gradient(rgba(0, 0, 0, .12), rgba(0, 0, 0, .12)),
+    url("assets/events-spiral.webp");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
     color: white;
     position: relative;
     overflow: hidden;
 }
 
 .events-wrap:before {
-    content: "";
-    position: absolute;
-    width: 380px;
-    height: 380px;
-    border: 55px solid rgba(246, 169, 26, .1);
-    border-radius: 50%;
-    right: -100px;
-    top: -150px;
+    content: none;
 }
 
 .events {
